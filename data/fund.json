@@ -23,7 +23,7 @@
     "growth_mid": -0.2,
     "target_method": "model_12m_range",
     "v_score": 0,
-    "pe_pctl": 83.2,
+    "pe_pctl": 83.3,
     "peer_detail": {
       "rel_roe": 2,
       "rel_rev": 2,
@@ -63,7 +63,7 @@
     "growth_mid": -5.4,
     "target_method": "model_12m_range",
     "v_score": 1,
-    "pe_pctl": 6.8,
+    "pe_pctl": 7.0,
     "peer_detail": {
       "rel_roe": 2,
       "rel_rev": 0,
@@ -111,7 +111,7 @@
       "rel_gm": -1
     },
     "peer_median": {
-      "roe": 20.8,
+      "roe": 11.4,
       "rev_g": 37.4,
       "debt": 50.5,
       "gm": 26.1
@@ -137,21 +137,21 @@
     "space": null,
     "space_low": null,
     "space_high": null,
-    "score": 4,
+    "score": 6,
     "verdict": "好",
     "fair_pe": 50.6,
     "growth_mid": 50.0,
     "target_method": null,
     "v_score": null,
-    "pe_pctl": 1.8,
+    "pe_pctl": 1.9,
     "peer_detail": {
-      "rel_roe": 0,
+      "rel_roe": 2,
       "rel_rev": 2,
       "rel_debt": 1,
       "rel_gm": 1
     },
     "peer_median": {
-      "roe": 20.8,
+      "roe": 11.4,
       "rev_g": 37.4,
       "debt": 50.5,
       "gm": 26.1
@@ -179,7 +179,7 @@
     "space_high": null,
     "score": 4,
     "verdict": "中",
-    "fair_pe": 65.2,
+    "fair_pe": 65.4,
     "growth_mid": 50.0,
     "target_method": null,
     "v_score": null,
