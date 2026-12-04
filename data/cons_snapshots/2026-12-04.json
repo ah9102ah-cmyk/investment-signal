@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-04",
+ "indexes": {
+  "中证500": {
+   "cons": 500,
+   "valid": 103,
+   "above_ma250_ratio": 0.252,
+   "up20_ratio": 0.243,
+   "eq_ret20": -0.0486,
+   "index_ret20": null,
+   "direction": null
+  },
+  "中证白酒": {
+   "error": "成分股行情不可用",
+   "cons": 17
+  },
+  "中证医疗": {
+   "cons": 50,
+   "valid": 2,
+   "above_ma250_ratio": 0.0,
+   "up20_ratio": 0.0,
+   "eq_ret20": -0.0803,
+   "index_ret20": null,
+   "direction": null
+  },
+  "科创50": {
+   "cons": 50,
+   "valid": 2,
+   "above_ma250_ratio": 0.0,
+   "up20_ratio": 0.0,
+   "eq_ret20": -0.0873,
+   "index_ret20": null,
+   "direction": null
+  }
+ }
+}
