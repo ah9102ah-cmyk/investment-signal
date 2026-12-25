@@ -10959,7 +10959,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": 0.0,
     "bh_4w": -0.08959730575787794,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": 0.0,
+    "bh_12w": -0.11535056873268179,
+    "common_v1_12w": 0.0
    },
    "中证500": {
     "strategy_version": "category_v2_shadow_v4",
@@ -11186,7 +11189,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": 0.0,
     "bh_4w": -0.13935055727145362,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": 0.0,
+    "bh_12w": -0.15741940943201005,
+    "common_v1_12w": 0.0
    },
    "科创50": {
     "strategy_version": "category_v2_shadow_v4",
@@ -11413,7 +11419,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": 0.0,
     "bh_4w": -0.20399605477330063,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": 0.0,
+    "bh_12w": -0.19523426296267155,
+    "common_v1_12w": 0.0
    },
    "中证白酒": {
     "strategy_version": "category_v2_shadow_v4",
@@ -11644,7 +11653,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": 0.0,
     "bh_4w": 0.03924035504793366,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": 0.0,
+    "bh_12w": 0.14859557094498443,
+    "common_v1_12w": 0.0
    },
    "中证医疗": {
     "strategy_version": "category_v2_shadow_v4",
@@ -11875,7 +11887,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": 0.0,
     "bh_4w": 0.0029567145358606606,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": 0.0,
+    "bh_12w": 0.02006502082698458,
+    "common_v1_12w": 0.0
    },
    "红利低波": {
     "strategy_version": "category_v2_shadow_v4",
@@ -12070,7 +12085,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": 0.0,
     "bh_4w": 0.0244932432432432,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": 0.0,
+    "bh_12w": 0.03547297297297258,
+    "common_v1_12w": 0.0
    },
    "黄金": {
     "strategy_version": "category_v2_shadow_v4",
@@ -12297,7 +12315,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": -0.00976900876900888,
     "bh_4w": -0.09146409146409173,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": -0.00976900876900888,
+    "bh_12w": -0.16827616827616898,
+    "common_v1_12w": 0.0
    }
   },
   "warnings": [],
@@ -12618,7 +12639,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": 0.0,
     "bh_4w": -0.10219096491662838,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": 0.0,
+    "bh_12w": -0.12081168875052439,
+    "common_v1_12w": 0.0
    },
    "中证500": {
     "strategy_version": "category_v2_shadow_v4",
@@ -12845,7 +12869,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": 0.0,
     "bh_4w": -0.1781043458415259,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": 0.0,
+    "bh_12w": -0.1713389305187385,
+    "common_v1_12w": 0.0
    },
    "科创50": {
     "strategy_version": "category_v2_shadow_v4",
@@ -13072,7 +13099,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": 0.0,
     "bh_4w": -0.28425829443790196,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": 0.0,
+    "bh_12w": -0.23876759542996673,
+    "common_v1_12w": 0.0
    },
    "中证白酒": {
     "strategy_version": "category_v2_shadow_v4",
@@ -13303,7 +13333,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": 0.0,
     "bh_4w": 0.09278779382091606,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": 0.0,
+    "bh_12w": 0.1758552579859003,
+    "common_v1_12w": 0.0
    },
    "中证医疗": {
     "strategy_version": "category_v2_shadow_v4",
@@ -13534,7 +13567,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": 0.0,
     "bh_4w": -0.022305153034088754,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": 0.0,
+    "bh_12w": -0.011602720473972483,
+    "common_v1_12w": -0.0010000000000000009
    },
    "红利低波": {
     "strategy_version": "category_v2_shadow_v4",
@@ -13729,7 +13765,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": 0.0,
     "bh_4w": 0.048945147679324785,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": 0.0,
+    "bh_12w": 0.05485232067510504,
+    "common_v1_12w": 0.0
    },
    "黄金": {
     "strategy_version": "category_v2_shadow_v4",
@@ -13956,7 +13995,10 @@
     "common_v1_1w": 0.0,
     "fwd_4w": 0.0,
     "bh_4w": -0.07658170232134731,
-    "common_v1_4w": 0.0
+    "common_v1_4w": 0.0,
+    "fwd_12w": 0.0,
+    "bh_12w": -0.1571461083295409,
+    "common_v1_12w": 0.0
    }
   },
   "warnings": [
@@ -24242,7 +24284,10 @@
     },
     "fwd_1w": 0.0,
     "bh_1w": -0.014095287788021937,
-    "common_v1_1w": 0.0
+    "common_v1_1w": 0.0,
+    "fwd_4w": 0.0,
+    "bh_4w": -0.039433333497413625,
+    "common_v1_4w": 0.0
    },
    "中证500": {
     "strategy_version": "category_v2_shadow_v4",
@@ -24466,7 +24511,10 @@
     },
     "fwd_1w": 0.0,
     "bh_1w": 0.016062075224554162,
-    "common_v1_1w": 0.0
+    "common_v1_1w": 0.0,
+    "fwd_4w": 0.0,
+    "bh_4w": 0.0006557242030342803,
+    "common_v1_4w": 0.0
    },
    "科创50": {
     "strategy_version": "category_v2_shadow_v4",
@@ -24690,7 +24738,10 @@
     },
     "fwd_1w": 0.0,
     "bh_1w": 0.011015784586815291,
-    "common_v1_1w": 0.0
+    "common_v1_1w": 0.0,
+    "fwd_4w": 0.0,
+    "bh_4w": -0.08291922005571029,
+    "common_v1_4w": 0.0
    },
    "中证白酒": {
     "strategy_version": "category_v2_shadow_v4",
@@ -24918,7 +24969,10 @@
     },
     "fwd_1w": 0.0,
     "bh_1w": 0.061248899346970864,
-    "common_v1_1w": 0.0
+    "common_v1_1w": 0.0,
+    "fwd_4w": 0.0,
+    "bh_4w": 0.07878872570674655,
+    "common_v1_4w": 0.0
    },
    "中证医疗": {
     "strategy_version": "category_v2_shadow_v4",
@@ -25146,7 +25200,10 @@
     },
     "fwd_1w": 0.0,
     "bh_1w": -0.01802357663923737,
-    "common_v1_1w": 0.0
+    "common_v1_1w": 0.0,
+    "fwd_4w": 0.0,
+    "bh_4w": 0.008598681697178812,
+    "common_v1_4w": -0.0010000000000000009
    },
    "红利低波": {
     "strategy_version": "category_v2_shadow_v4",
@@ -25338,7 +25395,10 @@
     },
     "fwd_1w": 0.0,
     "bh_1w": -0.0016038492381718061,
-    "common_v1_1w": 0.0
+    "common_v1_1w": 0.0,
+    "fwd_4w": 0.0,
+    "bh_4w": 0.002405773857256932,
+    "common_v1_4w": 0.0
    },
    "黄金": {
     "strategy_version": "category_v2_shadow_v4",
@@ -25562,7 +25622,10 @@
     },
     "fwd_1w": 0.0,
     "bh_1w": -0.0017470770057788076,
-    "common_v1_1w": 0.0
+    "common_v1_1w": 0.0,
+    "fwd_4w": 0.0,
+    "bh_4w": -0.004569278322806181,
+    "common_v1_4w": 0.0
    }
   },
   "warnings": [
@@ -27519,7 +27582,10 @@
       "price_date": "2026-12-18",
       "candidate": "trend"
      }
-    }
+    },
+    "fwd_1w": 0.0,
+    "bh_1w": -0.022016187636254347,
+    "common_v1_1w": 0.0
    },
    "中证500": {
     "strategy_version": "category_v2_shadow_v4",
@@ -27740,7 +27806,10 @@
       "price_date": "2026-12-18",
       "candidate": "trend"
      }
-    }
+    },
+    "fwd_1w": 0.0,
+    "bh_1w": -0.024714914007227584,
+    "common_v1_1w": 0.0
    },
    "科创50": {
     "strategy_version": "category_v2_shadow_v4",
@@ -27961,7 +28030,10 @@
       "price_date": "2026-12-18",
       "candidate": "trend"
      }
-    }
+    },
+    "fwd_1w": 0.0,
+    "bh_1w": -0.0813155740754522,
+    "common_v1_1w": 0.0
    },
    "中证白酒": {
     "strategy_version": "category_v2_shadow_v4",
@@ -28186,7 +28258,10 @@
       "price_date": "2026-12-18",
       "candidate": "trend"
      }
-    }
+    },
+    "fwd_1w": 0.0,
+    "bh_1w": 0.0036205597469243234,
+    "common_v1_1w": 0.0
    },
    "中证医疗": {
     "strategy_version": "category_v2_shadow_v4",
@@ -28411,7 +28486,10 @@
       "price_date": "2026-12-18",
       "candidate": "trend"
      }
-    }
+    },
+    "fwd_1w": 0.0,
+    "bh_1w": -0.00020737971225304186,
+    "common_v1_1w": -0.0010000000000000009
    },
    "红利低波": {
     "strategy_version": "category_v2_shadow_v4",
@@ -28600,7 +28678,10 @@
       "price_date": "2026-12-18",
       "candidate": "trend"
      }
-    }
+    },
+    "fwd_1w": 0.0,
+    "bh_1w": 0.010509296685529357,
+    "common_v1_1w": 0.0
    },
    "黄金": {
     "strategy_version": "category_v2_shadow_v4",
@@ -28821,7 +28902,10 @@
       "price_date": "2026-12-18",
       "candidate": "trend"
      }
-    }
+    },
+    "fwd_1w": 0.0,
+    "bh_1w": -0.015419380566263463,
+    "common_v1_1w": 0.0
    }
   },
   "warnings": [],
@@ -28879,6 +28963,1625 @@
     "now": 4.991,
     "prev20": 5.044,
     "date": "2026-12-17"
+   }
+  }
+ },
+ "2026-12-25": {
+  "date": "2026-12-25",
+  "entries": {
+   "沪深300": {
+    "strategy_version": "category_v2_shadow_v4",
+    "candidate": "no_candidate",
+    "signal_date": "2026-12-25",
+    "price_date": "2026-12-25",
+    "price": 3902.84,
+    "formal": "卖出",
+    "shadow": "卖出",
+    "match": true,
+    "reason": "",
+    "flapping": false,
+    "valuation_score": 0,
+    "macro_score": null,
+    "breadth_score": null,
+    "earnings_score": null,
+    "trend_score": -2,
+    "momentum_score": -2,
+    "structural_score": 0.0,
+    "technical_score": -2.0,
+    "composite_score": -1.11,
+    "available_weight_ratio": 0.9,
+    "data_quality": "降级",
+    "degraded_fields": [
+     "宽度缺失"
+    ],
+    "data_sources": {
+     "price": {
+      "source": "腾讯/中证日线",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     },
+     "valuation": {
+      "source": "中证官网滚动PE",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     },
+     "pb": {
+      "source": "乐咕沪深300PB",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     },
+     "erp": {
+      "source": "中证PE+新浪中债10Y",
+      "data_date": "2026-12-24",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 1,
+      "status": "ok",
+      "fallback_source": null
+     }
+    },
+    "class_rank": 1,
+    "risk_cluster": "大盘权益",
+    "candidates_research": {
+     "value": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "宽基核心",
+      "asset_name": "沪深300",
+      "valuation_score": 0,
+      "macro_score": null,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": -2,
+      "quality_score": null,
+      "structural_score": 0.0,
+      "technical_score": -2.0,
+      "composite_score": -1.0,
+      "available_weight_ratio": 0.9,
+      "action": "卖出",
+      "action_reason": "中长期多数周期向下，短期动能也已转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "pb": {
+        "source": "乐咕沪深300PB",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "erp": {
+        "source": "中证PE+新浪中债10Y",
+        "data_date": "2026-12-24",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 1,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "大盘权益",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "value"
+     },
+     "balanced": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "宽基核心",
+      "asset_name": "沪深300",
+      "valuation_score": 0,
+      "macro_score": null,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": -2,
+      "quality_score": null,
+      "structural_score": 0.0,
+      "technical_score": -2.0,
+      "composite_score": -1.11,
+      "available_weight_ratio": 0.9,
+      "action": "卖出",
+      "action_reason": "中长期多数周期向下，短期动能也已转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "pb": {
+        "source": "乐咕沪深300PB",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "erp": {
+        "source": "中证PE+新浪中债10Y",
+        "data_date": "2026-12-24",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 1,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "大盘权益",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "balanced"
+     },
+     "trend": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "宽基核心",
+      "asset_name": "沪深300",
+      "valuation_score": 0,
+      "macro_score": null,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": -2,
+      "quality_score": null,
+      "structural_score": 0.0,
+      "technical_score": -2.0,
+      "composite_score": -1.22,
+      "available_weight_ratio": 0.9,
+      "action": "卖出",
+      "action_reason": "中长期多数周期向下，短期动能也已转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "pb": {
+        "source": "乐咕沪深300PB",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "erp": {
+        "source": "中证PE+新浪中债10Y",
+        "data_date": "2026-12-24",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 1,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "大盘权益",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "trend"
+     }
+    }
+   },
+   "中证500": {
+    "strategy_version": "category_v2_shadow_v4",
+    "candidate": "no_candidate",
+    "signal_date": "2026-12-25",
+    "price_date": "2026-12-25",
+    "price": 6317.77,
+    "formal": "卖出",
+    "shadow": "卖出",
+    "match": true,
+    "reason": "",
+    "flapping": true,
+    "valuation_score": -1,
+    "macro_score": null,
+    "breadth_score": -2,
+    "earnings_score": null,
+    "trend_score": -2,
+    "momentum_score": -1,
+    "structural_score": -1.34,
+    "technical_score": -1.81,
+    "composite_score": -1.63,
+    "available_weight_ratio": 1.0,
+    "data_quality": "降级",
+    "degraded_fields": [
+     "宽度仅当前截面"
+    ],
+    "data_sources": {
+     "price": {
+      "source": "腾讯/中证日线",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     },
+     "valuation": {
+      "source": "中证官网滚动PE",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     },
+     "breadth": {
+      "source": "成分股宽度快照",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     }
+    },
+    "class_rank": 1,
+    "risk_cluster": "中小盘权益",
+    "candidates_research": {
+     "value": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "宽基核心",
+      "asset_name": "中证500",
+      "valuation_score": -1,
+      "macro_score": null,
+      "breadth_score": -2,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": -1,
+      "quality_score": null,
+      "structural_score": -1.3,
+      "technical_score": -1.79,
+      "composite_score": -1.58,
+      "available_weight_ratio": 1.0,
+      "action": "卖出",
+      "action_reason": "中长期多数周期向下，短期动能也已转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度仅当前截面"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "breadth": {
+        "source": "成分股宽度快照",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "中小盘权益",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "value"
+     },
+     "balanced": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "宽基核心",
+      "asset_name": "中证500",
+      "valuation_score": -1,
+      "macro_score": null,
+      "breadth_score": -2,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": -1,
+      "quality_score": null,
+      "structural_score": -1.34,
+      "technical_score": -1.81,
+      "composite_score": -1.63,
+      "available_weight_ratio": 1.0,
+      "action": "卖出",
+      "action_reason": "中长期多数周期向下，短期动能也已转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度仅当前截面"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "breadth": {
+        "source": "成分股宽度快照",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "中小盘权益",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "balanced"
+     },
+     "trend": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "宽基核心",
+      "asset_name": "中证500",
+      "valuation_score": -1,
+      "macro_score": null,
+      "breadth_score": -2,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": -1,
+      "quality_score": null,
+      "structural_score": -1.39,
+      "technical_score": -1.82,
+      "composite_score": -1.68,
+      "available_weight_ratio": 1.0,
+      "action": "卖出",
+      "action_reason": "中长期多数周期向下，短期动能也已转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度仅当前截面"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "breadth": {
+        "source": "成分股宽度快照",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "中小盘权益",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "trend"
+     }
+    }
+   },
+   "科创50": {
+    "strategy_version": "category_v2_shadow_v4",
+    "candidate": "trend",
+    "signal_date": "2026-12-25",
+    "price_date": "2026-12-25",
+    "price": 1234.62,
+    "formal": "卖出",
+    "shadow": "卖出",
+    "match": true,
+    "reason": "",
+    "flapping": false,
+    "valuation_score": 1,
+    "macro_score": null,
+    "breadth_score": null,
+    "earnings_score": null,
+    "trend_score": -2,
+    "momentum_score": -2,
+    "structural_score": 1.0,
+    "technical_score": -2.0,
+    "composite_score": -1.61,
+    "available_weight_ratio": 0.77,
+    "data_quality": "降级",
+    "degraded_fields": [
+     "宽度缺失"
+    ],
+    "data_sources": {
+     "price": {
+      "source": "腾讯/中证日线",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     },
+     "valuation": {
+      "source": "中证官网滚动PE",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     },
+     "breadth": {
+      "source": "成分股宽度快照",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     }
+    },
+    "class_rank": 1,
+    "risk_cluster": "高成长科技",
+    "candidates_research": {
+     "value": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "高成长科技",
+      "asset_name": "科创50",
+      "valuation_score": 1,
+      "macro_score": null,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": -2,
+      "quality_score": null,
+      "structural_score": 1.0,
+      "technical_score": -2.0,
+      "composite_score": -1.2,
+      "available_weight_ratio": 0.75,
+      "action": "卖出",
+      "action_reason": "中长期多数周期向下，短期动能也已转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "breadth": {
+        "source": "成分股宽度快照",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "高成长科技",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "value"
+     },
+     "balanced": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "高成长科技",
+      "asset_name": "科创50",
+      "valuation_score": 1,
+      "macro_score": null,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": -2,
+      "quality_score": null,
+      "structural_score": 1.0,
+      "technical_score": -2.0,
+      "composite_score": -1.38,
+      "available_weight_ratio": 0.72,
+      "action": "卖出",
+      "action_reason": "中长期多数周期向下，短期动能也已转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "breadth": {
+        "source": "成分股宽度快照",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "高成长科技",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "balanced"
+     },
+     "trend": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "高成长科技",
+      "asset_name": "科创50",
+      "valuation_score": 1,
+      "macro_score": null,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": -2,
+      "quality_score": null,
+      "structural_score": 1.0,
+      "technical_score": -2.0,
+      "composite_score": -1.61,
+      "available_weight_ratio": 0.77,
+      "action": "卖出",
+      "action_reason": "中长期多数周期向下，短期动能也已转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "breadth": {
+        "source": "成分股宽度快照",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "高成长科技",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "trend"
+     }
+    }
+   },
+   "中证白酒": {
+    "strategy_version": "category_v2_shadow_v4",
+    "candidate": "no_candidate",
+    "signal_date": "2026-12-25",
+    "price_date": "2026-12-25",
+    "price": 7179.49,
+    "formal": "持有",
+    "shadow": "持有",
+    "match": true,
+    "reason": "",
+    "flapping": false,
+    "valuation_score": -1,
+    "macro_score": null,
+    "breadth_score": null,
+    "earnings_score": null,
+    "trend_score": -2,
+    "momentum_score": 0,
+    "structural_score": -1.0,
+    "technical_score": -1.39,
+    "composite_score": -1.21,
+    "available_weight_ratio": 0.68,
+    "data_quality": "降级",
+    "degraded_fields": [
+     "宽度缺失",
+     "盈利周期缺失"
+    ],
+    "data_sources": {
+     "price": {
+      "source": "腾讯/中证日线",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     },
+     "valuation": {
+      "source": "中证官网滚动PE",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     },
+     "breadth": {
+      "source": "成分股宽度快照",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     }
+    },
+    "class_rank": 1,
+    "risk_cluster": "消费行业",
+    "candidates_research": {
+     "value": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "行业主题",
+      "asset_name": "中证白酒",
+      "valuation_score": -1,
+      "macro_score": null,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": 0,
+      "quality_score": null,
+      "structural_score": -1.0,
+      "technical_score": -1.43,
+      "composite_score": -1.2,
+      "available_weight_ratio": 0.75,
+      "action": "卖出",
+      "action_reason": "估值结构与价格走势同步转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度缺失",
+       "盈利周期缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "breadth": {
+        "source": "成分股宽度快照",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "消费行业",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "value"
+     },
+     "balanced": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "行业主题",
+      "asset_name": "中证白酒",
+      "valuation_score": -1,
+      "macro_score": null,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": 0,
+      "quality_score": null,
+      "structural_score": -1.0,
+      "technical_score": -1.39,
+      "composite_score": -1.21,
+      "available_weight_ratio": 0.68,
+      "action": "卖出",
+      "action_reason": "估值结构与价格走势同步转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度缺失",
+       "盈利周期缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "breadth": {
+        "source": "成分股宽度快照",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "消费行业",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "balanced"
+     },
+     "trend": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "行业主题",
+      "asset_name": "中证白酒",
+      "valuation_score": -1,
+      "macro_score": null,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": 0,
+      "quality_score": null,
+      "structural_score": -1.0,
+      "technical_score": -1.56,
+      "composite_score": -1.36,
+      "available_weight_ratio": 0.7,
+      "action": "卖出",
+      "action_reason": "估值结构与价格走势同步转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度缺失",
+       "盈利周期缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "breadth": {
+        "source": "成分股宽度快照",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "消费行业",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "trend"
+     }
+    }
+   },
+   "中证医疗": {
+    "strategy_version": "category_v2_shadow_v4",
+    "candidate": "no_candidate",
+    "signal_date": "2026-12-25",
+    "price_date": "2026-12-25",
+    "price": 6653.08,
+    "formal": "持有",
+    "shadow": "持有",
+    "match": true,
+    "reason": "",
+    "flapping": false,
+    "valuation_score": 1,
+    "macro_score": null,
+    "breadth_score": -2,
+    "earnings_score": null,
+    "trend_score": -2,
+    "momentum_score": 0,
+    "structural_score": -0.5,
+    "technical_score": -1.39,
+    "composite_score": -0.82,
+    "available_weight_ratio": 1.0,
+    "data_quality": "降级",
+    "degraded_fields": [
+     "宽度仅当前截面",
+     "盈利周期缺失"
+    ],
+    "data_sources": {
+     "price": {
+      "source": "腾讯/中证日线",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     },
+     "valuation": {
+      "source": "中证官网滚动PE",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     },
+     "breadth": {
+      "source": "成分股宽度快照",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     }
+    },
+    "class_rank": 1,
+    "risk_cluster": "医疗行业",
+    "candidates_research": {
+     "value": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "行业主题",
+      "asset_name": "中证医疗",
+      "valuation_score": 1,
+      "macro_score": null,
+      "breadth_score": -2,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": 0,
+      "quality_score": null,
+      "structural_score": -0.15,
+      "technical_score": -1.43,
+      "composite_score": -0.6,
+      "available_weight_ratio": 1.0,
+      "action": "持有",
+      "action_reason": "双轮尚未同时确认，继续观察",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度仅当前截面",
+       "盈利周期缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "breadth": {
+        "source": "成分股宽度快照",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "医疗行业",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "value"
+     },
+     "balanced": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "行业主题",
+      "asset_name": "中证医疗",
+      "valuation_score": 1,
+      "macro_score": null,
+      "breadth_score": -2,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": 0,
+      "quality_score": null,
+      "structural_score": -0.5,
+      "technical_score": -1.39,
+      "composite_score": -0.82,
+      "available_weight_ratio": 1.0,
+      "action": "持有",
+      "action_reason": "双轮尚未同时确认，继续观察",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度仅当前截面",
+       "盈利周期缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "breadth": {
+        "source": "成分股宽度快照",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "医疗行业",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "balanced"
+     },
+     "trend": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "行业主题",
+      "asset_name": "中证医疗",
+      "valuation_score": 1,
+      "macro_score": null,
+      "breadth_score": -2,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": 0,
+      "quality_score": null,
+      "structural_score": -0.64,
+      "technical_score": -1.56,
+      "composite_score": -1.05,
+      "available_weight_ratio": 1.0,
+      "action": "卖出",
+      "action_reason": "综合弱项达到退出门槛",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "宽度仅当前截面",
+       "盈利周期缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "breadth": {
+        "source": "成分股宽度快照",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "医疗行业",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "trend"
+     }
+    }
+   },
+   "红利低波": {
+    "strategy_version": "category_v2_shadow_v4",
+    "candidate": "no_candidate",
+    "signal_date": "2026-12-25",
+    "price_date": "2026-12-25",
+    "price": 1.25,
+    "formal": "持有",
+    "shadow": "持有",
+    "match": true,
+    "reason": "",
+    "flapping": false,
+    "valuation_score": -2,
+    "macro_score": null,
+    "breadth_score": null,
+    "earnings_score": null,
+    "trend_score": 2,
+    "momentum_score": 1,
+    "structural_score": -2.0,
+    "technical_score": 1.8,
+    "composite_score": -0.1,
+    "available_weight_ratio": 1.0,
+    "data_quality": "降级",
+    "degraded_fields": [
+     "dividend"
+    ],
+    "data_sources": {
+     "price": {
+      "source": "腾讯/中证日线",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     },
+     "valuation": {
+      "source": "中证官网滚动PE",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     }
+    },
+    "class_rank": 1,
+    "risk_cluster": "防守/红利",
+    "candidates_research": {
+     "value": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "红利因子",
+      "asset_name": "红利低波",
+      "valuation_score": -2,
+      "macro_score": null,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": 2,
+      "momentum_score": 1,
+      "quality_score": null,
+      "structural_score": -2.0,
+      "technical_score": 1.75,
+      "composite_score": -0.5,
+      "available_weight_ratio": 1.0,
+      "action": "持有",
+      "action_reason": "双轮尚未同时确认，继续观察",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "dividend"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "防守/红利",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "value"
+     },
+     "balanced": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "红利因子",
+      "asset_name": "红利低波",
+      "valuation_score": -2,
+      "macro_score": null,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": 2,
+      "momentum_score": 1,
+      "quality_score": null,
+      "structural_score": -2.0,
+      "technical_score": 1.8,
+      "composite_score": -0.1,
+      "available_weight_ratio": 1.0,
+      "action": "持有",
+      "action_reason": "双轮尚未同时确认，继续观察",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "dividend"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "防守/红利",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "balanced"
+     },
+     "trend": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "红利因子",
+      "asset_name": "红利低波",
+      "valuation_score": -2,
+      "macro_score": null,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": 2,
+      "momentum_score": 1,
+      "quality_score": null,
+      "structural_score": -2.0,
+      "technical_score": 1.73,
+      "composite_score": 0.05,
+      "available_weight_ratio": 1.0,
+      "action": "持有",
+      "action_reason": "双轮尚未同时确认，继续观察",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "dividend"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "valuation": {
+        "source": "中证官网滚动PE",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "防守/红利",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": "2026-12-25",
+      "price_date": "2026-12-25",
+      "candidate": "trend"
+     }
+    }
+   },
+   "黄金": {
+    "strategy_version": "category_v2_shadow_v4",
+    "candidate": "no_candidate",
+    "signal_date": "2026-12-25",
+    "price_date": "2026-12-25",
+    "price": 7.407,
+    "formal": "卖出",
+    "shadow": "卖出",
+    "match": true,
+    "reason": "",
+    "flapping": true,
+    "valuation_score": null,
+    "macro_score": -2.0,
+    "breadth_score": null,
+    "earnings_score": null,
+    "trend_score": -2,
+    "momentum_score": -1,
+    "structural_score": 0.0,
+    "technical_score": -1.72,
+    "composite_score": -1.0,
+    "available_weight_ratio": 1.0,
+    "data_quality": "降级",
+    "degraded_fields": [
+     "美元指数缺失"
+    ],
+    "data_sources": {
+     "price": {
+      "source": "腾讯/中证日线",
+      "data_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 0,
+      "status": "ok",
+      "fallback_source": null
+     },
+     "us10y": {
+      "source": "新浪美债10Y",
+      "data_date": "2026-12-24",
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": 1,
+      "status": "ok",
+      "fallback_source": "bond_zh_us_rate(英为)"
+     },
+     "dollar": {
+      "source": "新浪DINIW实时",
+      "data_date": null,
+      "fetched_at": "2026-12-25T16:53:03",
+      "staleness_days": null,
+      "status": "unknown",
+      "fallback_source": null
+     }
+    },
+    "class_rank": 1,
+    "risk_cluster": "实物资产",
+    "candidates_research": {
+     "value": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "实物资产",
+      "asset_name": "黄金",
+      "valuation_score": null,
+      "macro_score": -2.0,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": -1,
+      "quality_score": null,
+      "structural_score": 0.0,
+      "technical_score": -1.7,
+      "composite_score": -0.85,
+      "available_weight_ratio": 1.0,
+      "action": "卖出",
+      "action_reason": "中长期多数周期向下，短期动能也已转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "美元指数缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "us10y": {
+        "source": "新浪美债10Y",
+        "data_date": "2026-12-24",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 1,
+        "status": "ok",
+        "fallback_source": "bond_zh_us_rate(英为)"
+       },
+       "dollar": {
+        "source": "新浪DINIW实时",
+        "data_date": null,
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": null,
+        "status": "unknown",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "实物资产",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": null,
+      "price_date": "2026-12-25",
+      "candidate": "value"
+     },
+     "balanced": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "实物资产",
+      "asset_name": "黄金",
+      "valuation_score": null,
+      "macro_score": -2.0,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": -1,
+      "quality_score": null,
+      "structural_score": 0.0,
+      "technical_score": -1.72,
+      "composite_score": -1.0,
+      "available_weight_ratio": 1.0,
+      "action": "卖出",
+      "action_reason": "中长期多数周期向下，短期动能也已转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "美元指数缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "us10y": {
+        "source": "新浪美债10Y",
+        "data_date": "2026-12-24",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 1,
+        "status": "ok",
+        "fallback_source": "bond_zh_us_rate(英为)"
+       },
+       "dollar": {
+        "source": "新浪DINIW实时",
+        "data_date": null,
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": null,
+        "status": "unknown",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "实物资产",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": null,
+      "price_date": "2026-12-25",
+      "candidate": "balanced"
+     },
+     "trend": {
+      "strategy_version": "category_v2_shadow_v4",
+      "strategy_type": "实物资产",
+      "asset_name": "黄金",
+      "valuation_score": null,
+      "macro_score": -2.0,
+      "breadth_score": null,
+      "earnings_score": null,
+      "trend_score": -2,
+      "momentum_score": -1,
+      "quality_score": null,
+      "structural_score": 0.0,
+      "technical_score": -1.77,
+      "composite_score": -1.15,
+      "available_weight_ratio": 1.0,
+      "action": "卖出",
+      "action_reason": "中长期多数周期向下，短期动能也已转弱",
+      "data_quality": "降级",
+      "degraded_fields": [
+       "美元指数缺失"
+      ],
+      "data_sources": {
+       "price": {
+        "source": "腾讯/中证日线",
+        "data_date": "2026-12-25",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 0,
+        "status": "ok",
+        "fallback_source": null
+       },
+       "us10y": {
+        "source": "新浪美债10Y",
+        "data_date": "2026-12-24",
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": 1,
+        "status": "ok",
+        "fallback_source": "bond_zh_us_rate(英为)"
+       },
+       "dollar": {
+        "source": "新浪DINIW实时",
+        "data_date": null,
+        "fetched_at": "2026-12-25T16:53:03",
+        "staleness_days": null,
+        "status": "unknown",
+        "fallback_source": null
+       }
+      },
+      "class_rank": null,
+      "risk_cluster": "实物资产",
+      "risk_warning": null,
+      "signal_date": "2026-12-25",
+      "valuation_date": null,
+      "price_date": "2026-12-25",
+      "candidate": "trend"
+     }
+    }
+   }
+  },
+  "warnings": [
+   "多个权益指数同时走弱，权益整体偏弱，暂不适合加仓权益类"
+  ],
+  "health": {
+   "沪深300": {
+    "days": 3396,
+    "first": "2013-01-01",
+    "last": "2026-12-25",
+    "pe_valid": 3396,
+    "us10y_valid": null
+   },
+   "中证500": {
+    "days": 3397,
+    "first": "2013-01-01",
+    "last": "2026-12-25",
+    "pe_valid": 3397,
+    "us10y_valid": null
+   },
+   "科创50": {
+    "days": 1695,
+    "first": "2013-01-01",
+    "last": "2026-12-25",
+    "pe_valid": 1573,
+    "us10y_valid": null
+   },
+   "中证白酒": {
+    "days": 3397,
+    "first": "2013-01-01",
+    "last": "2026-12-25",
+    "pe_valid": 2804,
+    "us10y_valid": null
+   },
+   "中证医疗": {
+    "days": 3397,
+    "first": "2013-01-01",
+    "last": "2026-12-25",
+    "pe_valid": 2825,
+    "us10y_valid": null
+   },
+   "红利低波": {
+    "days": 1924,
+    "first": "2019-01-18",
+    "last": "2026-12-25",
+    "pe_valid": 1924,
+    "us10y_valid": null
+   },
+   "黄金": {
+    "days": 3262,
+    "first": "2013-07-29",
+    "last": "2026-12-25",
+    "pe_valid": null,
+    "us10y_valid": 931
+   },
+   "fund_us10y": {
+    "now": 5.032,
+    "prev20": 4.862,
+    "date": "2026-12-24"
    }
   }
  }
