@@ -63,7 +63,7 @@
     "growth_mid": -5.4,
     "target_method": "model_12m_range",
     "v_score": 1,
-    "pe_pctl": 13.6,
+    "pe_pctl": 14.5,
     "peer_detail": {
       "rel_roe": 2,
       "rel_rev": 0,
@@ -103,7 +103,7 @@
     "growth_mid": -1.2,
     "target_method": "model_12m_range",
     "v_score": 1,
-    "pe_pctl": 16.0,
+    "pe_pctl": 16.7,
     "peer_detail": {
       "rel_roe": -2,
       "rel_rev": -2,
@@ -143,7 +143,7 @@
     "growth_mid": 50.0,
     "target_method": null,
     "v_score": null,
-    "pe_pctl": 0.7,
+    "pe_pctl": 1.1,
     "peer_detail": {
       "rel_roe": 2,
       "rel_rev": 2,
@@ -183,16 +183,12 @@
     "growth_mid": 50.0,
     "target_method": null,
     "v_score": null,
-    "pe_pctl": 7.1,
+    "pe_pctl": 8.6,
     "cyclical": {
       "percentile": 15,
       "hint_score": 1,
-      "label": "盈利处在自己近6年低位(周期可能偏底)",
+      "label": "盈利处在自己近5年低位(周期可能偏底)",
       "annuals": [
-        [
-          2020,
-          8.3
-        ],
         [
           2021,
           37.28
@@ -241,7 +237,7 @@
     "growth_mid": 13.2,
     "target_method": "model_12m_range",
     "v_score": 2,
-    "pe_pctl": 4.4,
+    "pe_pctl": 6.4,
     "peer_detail": {
       "rel_roe": 2,
       "rel_rev": 2,
@@ -281,7 +277,7 @@
     "growth_mid": 5.1,
     "target_method": "model_12m_range",
     "v_score": 0,
-    "pe_pctl": 68.1,
+    "pe_pctl": 68.5,
     "peer_detail": {
       "rel_roe": 0,
       "rel_rev": -2,
@@ -299,8 +295,8 @@
   },
   "sh512890": {
     "name": "红利低波",
-    "pe": 8.65,
-    "div_yield": 4.59,
+    "pe": 8.55,
+    "div_yield": 4.43,
     "v_score": -2,
     "v_method": "自身5年PE分位(股息率仅作背景)",
     "v_quality": "完整(PE；股息率仅作背景)",
@@ -308,12 +304,12 @@
       "pe": -2,
       "dividend": null
     },
-    "valuation_date": "2026-12-30"
+    "valuation_date": "2026-12-31"
   },
   "sh000300": {
     "name": "沪深300",
-    "pe": 14.14,
-    "div_yield": 2.91,
+    "pe": 14.2,
+    "div_yield": 2.76,
     "v_score": 0,
     "v_method": "自身5年PE/PB/股债利差分位",
     "v_quality": "完整",
@@ -322,23 +318,23 @@
       "pb": 1,
       "erp": 0
     },
-    "valuation_date": "2026-12-30"
+    "valuation_date": "2026-12-31"
   },
   "sh000905": {
     "name": "中证500",
-    "pe": 23.06,
-    "div_yield": 1.85,
+    "pe": 23.48,
+    "div_yield": 1.83,
     "v_score": -2,
     "v_method": "自身5年PE分位",
     "v_quality": "完整",
     "v_components": {
       "pe": -2
     },
-    "valuation_date": "2026-12-30"
+    "valuation_date": "2026-12-31"
   },
   "sh000688": {
     "name": "科创50",
-    "pe": 141.72,
+    "pe": 143.67,
     "div_yield": 0.18,
     "v_score": -2,
     "v_method": "自身5年PE分位",
@@ -346,31 +342,31 @@
     "v_components": {
       "pe": -2
     },
-    "valuation_date": "2026-12-30"
+    "valuation_date": "2026-12-31"
   },
   "sz399997": {
     "name": "中证白酒",
     "pe": 22.43,
-    "div_yield": 3.84,
+    "div_yield": 3.58,
     "v_score": 0,
     "v_method": "自身5年PE分位",
     "v_quality": "完整",
     "v_components": {
       "pe": 0
     },
-    "valuation_date": "2026-12-30"
+    "valuation_date": "2026-12-31"
   },
   "sz399989": {
     "name": "中证医疗",
-    "pe": 29.59,
-    "div_yield": 1.42,
+    "pe": 30.18,
+    "div_yield": 1.46,
     "v_score": -2,
     "v_method": "自身5年PE分位",
     "v_quality": "完整",
     "v_components": {
       "pe": -2
     },
-    "valuation_date": "2026-12-30"
+    "valuation_date": "2026-12-31"
   },
   "00700": {
     "name": "腾讯控股",
@@ -432,7 +428,7 @@
     "np_g": -165.2,
     "debt": 56.5,
     "gm": 30.4,
-    "bps": 24.46,
+    "bps": 24.47,
     "eps_ttm": -13.53,
     "pe": null,
     "pb": 2.86,
@@ -448,7 +444,7 @@
     "growth_mid": 50.0,
     "target_method": null,
     "v_score": null,
-    "mcap": 3920.0
+    "mcap": 3963.0
   },
   "01810": {
     "name": "小米集团-W",
@@ -477,8 +473,8 @@
     "mcap": 5228.0
   },
   "us10y": {
-    "now": 5.066,
-    "prev20": 5.08,
-    "date": "2026-12-30"
+    "now": 5.206,
+    "prev20": 5.084,
+    "date": "2026-12-31"
   }
 }
